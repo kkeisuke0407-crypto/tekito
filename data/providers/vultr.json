@@ -196,7 +196,6 @@
         "sao",
         "mel",
         "bom",
-        "jnb",
         "tlv",
         "blr",
         "del",
@@ -223,7 +222,6 @@
         "dfw",
         "sea",
         "lax",
-        "atl",
         "ams",
         "lhr",
         "fra",
@@ -234,6 +232,7 @@
         "nrt",
         "waw",
         "mad",
+        "mxp",
         "icn",
         "mia",
         "sgp",
@@ -289,7 +288,6 @@
         "mel",
         "hnl",
         "bom",
-        "jnb",
         "tlv",
         "blr",
         "del",
@@ -438,6 +436,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-05T15:17:39.165Z",
+  "lastUpdated": "2026-12-06T15:20:29.125Z",
   "source": "api"
 }
