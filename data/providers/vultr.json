@@ -232,7 +232,6 @@
         "nrt",
         "waw",
         "mad",
-        "mxp",
         "icn",
         "mia",
         "sgp",
@@ -406,7 +405,6 @@
         "dfw",
         "sea",
         "lax",
-        "atl",
         "ams",
         "lhr",
         "fra",
@@ -436,6 +434,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-06T15:20:29.125Z",
+  "lastUpdated": "2026-12-07T18:39:17.854Z",
   "source": "api"
 }
