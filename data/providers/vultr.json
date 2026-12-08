@@ -193,9 +193,9 @@
         "sgp",
         "sto",
         "mex",
-        "sao",
         "mel",
         "bom",
+        "jnb",
         "tlv",
         "blr",
         "del",
@@ -222,6 +222,7 @@
         "dfw",
         "sea",
         "lax",
+        "atl",
         "ams",
         "lhr",
         "fra",
@@ -232,6 +233,7 @@
         "nrt",
         "waw",
         "mad",
+        "mxp",
         "icn",
         "mia",
         "sgp",
@@ -283,7 +285,6 @@
         "sgp",
         "sto",
         "mex",
-        "sao",
         "mel",
         "hnl",
         "bom",
@@ -405,6 +406,7 @@
         "dfw",
         "sea",
         "lax",
+        "atl",
         "ams",
         "lhr",
         "fra",
@@ -434,6 +436,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-07T18:39:17.854Z",
+  "lastUpdated": "2026-12-08T17:46:26.398Z",
   "source": "api"
 }
