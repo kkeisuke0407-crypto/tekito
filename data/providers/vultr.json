@@ -193,6 +193,7 @@
         "sgp",
         "sto",
         "mex",
+        "sao",
         "mel",
         "bom",
         "jnb",
@@ -233,7 +234,6 @@
         "nrt",
         "waw",
         "mad",
-        "mxp",
         "icn",
         "mia",
         "sgp",
@@ -288,6 +288,7 @@
         "mel",
         "hnl",
         "bom",
+        "jnb",
         "tlv",
         "blr",
         "del",
@@ -436,6 +437,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-08T17:46:26.398Z",
+  "lastUpdated": "2026-12-09T20:05:54.850Z",
   "source": "api"
 }
