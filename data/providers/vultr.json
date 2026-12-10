@@ -150,11 +150,10 @@
         "mex",
         "sao",
         "mel",
-        "bom",
+        "jnb",
         "tlv",
         "blr",
         "del",
-        "scl",
         "itm",
         "man"
       ],
@@ -195,7 +194,6 @@
         "mex",
         "sao",
         "mel",
-        "bom",
         "jnb",
         "tlv",
         "blr",
@@ -241,7 +239,6 @@
         "mex",
         "sao",
         "mel",
-        "bom",
         "jnb",
         "tlv",
         "blr",
@@ -287,12 +284,10 @@
         "mex",
         "mel",
         "hnl",
-        "bom",
         "jnb",
         "tlv",
         "blr",
         "del",
-        "scl",
         "itm",
         "man"
       ],
@@ -333,7 +328,6 @@
         "mex",
         "sao",
         "mel",
-        "bom",
         "jnb",
         "tlv",
         "blr",
@@ -379,7 +373,6 @@
         "mex",
         "sao",
         "mel",
-        "bom",
         "jnb",
         "tlv",
         "blr",
@@ -425,7 +418,6 @@
         "mex",
         "sao",
         "mel",
-        "bom",
         "jnb",
         "tlv",
         "blr",
@@ -437,6 +429,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-09T20:05:54.850Z",
+  "lastUpdated": "2026-12-10T22:03:33.609Z",
   "source": "api"
 }
