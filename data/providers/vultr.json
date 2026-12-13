@@ -196,7 +196,6 @@
         "sao",
         "mel",
         "bom",
-        "jnb",
         "tlv",
         "blr",
         "del",
@@ -234,7 +233,6 @@
         "nrt",
         "waw",
         "mad",
-        "mxp",
         "icn",
         "mia",
         "sgp",
@@ -438,6 +436,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-12T21:42:15.088Z",
+  "lastUpdated": "2026-12-13T20:59:25.319Z",
   "source": "api"
 }
