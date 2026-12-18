@@ -223,6 +223,7 @@
         "dfw",
         "sea",
         "lax",
+        "atl",
         "ams",
         "lhr",
         "fra",
@@ -233,6 +234,7 @@
         "nrt",
         "waw",
         "mad",
+        "mxp",
         "icn",
         "mia",
         "sgp",
@@ -245,6 +247,7 @@
         "tlv",
         "blr",
         "del",
+        "scl",
         "itm",
         "man"
       ],
@@ -283,6 +286,7 @@
         "sgp",
         "sto",
         "mex",
+        "sao",
         "mel",
         "hnl",
         "bom",
@@ -435,6 +439,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-17T12:31:18.274Z",
+  "lastUpdated": "2026-12-18T12:06:14.497Z",
   "source": "api"
 }
