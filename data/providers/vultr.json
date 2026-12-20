@@ -151,6 +151,7 @@
         "sao",
         "mel",
         "bom",
+        "jnb",
         "tlv",
         "blr",
         "del",
@@ -196,9 +197,11 @@
         "sao",
         "mel",
         "bom",
+        "jnb",
         "tlv",
         "blr",
         "del",
+        "scl",
         "itm",
         "man"
       ],
@@ -287,6 +290,7 @@
         "mel",
         "hnl",
         "bom",
+        "jnb",
         "tlv",
         "blr",
         "del",
@@ -435,6 +439,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-19T11:35:33.137Z",
+  "lastUpdated": "2026-12-20T11:44:09.582Z",
   "source": "api"
 }
