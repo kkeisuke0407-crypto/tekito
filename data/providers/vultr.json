@@ -235,6 +235,7 @@
         "nrt",
         "waw",
         "mad",
+        "mxp",
         "icn",
         "mia",
         "sgp",
@@ -286,7 +287,6 @@
         "sgp",
         "sto",
         "mex",
-        "sao",
         "mel",
         "hnl",
         "bom",
@@ -439,6 +439,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-24T13:23:33.218Z",
+  "lastUpdated": "2026-12-25T13:11:40.512Z",
   "source": "api"
 }
