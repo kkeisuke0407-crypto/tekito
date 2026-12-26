@@ -156,7 +156,6 @@
         "blr",
         "del",
         "scl",
-        "itm",
         "man"
       ],
       "category": "shared"
@@ -235,7 +234,6 @@
         "nrt",
         "waw",
         "mad",
-        "mxp",
         "icn",
         "mia",
         "sgp",
@@ -295,7 +293,6 @@
         "blr",
         "del",
         "scl",
-        "itm",
         "man"
       ],
       "category": "dedicated"
@@ -439,6 +436,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-25T13:11:40.512Z",
+  "lastUpdated": "2026-12-26T12:33:45.382Z",
   "source": "api"
 }
