@@ -156,6 +156,7 @@
         "blr",
         "del",
         "scl",
+        "itm",
         "man"
       ],
       "category": "shared"
@@ -285,6 +286,7 @@
         "sgp",
         "sto",
         "mex",
+        "sao",
         "mel",
         "hnl",
         "bom",
@@ -293,6 +295,7 @@
         "blr",
         "del",
         "scl",
+        "itm",
         "man"
       ],
       "category": "dedicated"
@@ -436,6 +439,6 @@
       "category": "dedicated"
     }
   ],
-  "lastUpdated": "2026-12-26T12:33:45.382Z",
+  "lastUpdated": "2026-12-27T12:46:12.869Z",
   "source": "api"
 }
